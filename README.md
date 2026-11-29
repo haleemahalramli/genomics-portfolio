@@ -1,6 +1,6 @@
 # Genomics portfolio
 
-Halima Alramli · MSc Molecular Medicine, Universiti Putra Malaysia
+Haleemah Alramli · MSc Molecular Medicine, Universiti Putra Malaysia
 
 Hands-on projects in human genetics and genomic data analysis, built alongside my MSc research on *MC4R* variants and obesity.
 
