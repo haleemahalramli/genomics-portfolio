@@ -10,7 +10,7 @@ Hands-on projects in human genetics and genomic data analysis, built alongside m
 |---|---|---|---|
 | 01 | [GWAS tutorial](01_GWAS_tutorial/) | Full genome-wide association workflow: sample and SNP QC, ancestry analysis against 1000 Genomes, association testing, Manhattan and QQ plots | PLINK 1.9 and 2.0, R (qqman), bash |
 | 02 | [MC4R variants across populations](02_MC4R_populations/) | Allele frequencies and LD of four *MC4R* obesity variants in five world populations | PLINK 2.0, bash, Python |
-- [03_obesity_variants_populations](03_obesity_variants_populations/): effect-allele frequencies of 10 obesity variants (MC4R, FTO, ADRB3, PCSK1, UCP1, UCP3) across gnomAD ancestry groups, with a focus on the Middle East
+[03_obesity_variants_populations](03_obesity_variants_populations/): effect-allele frequencies of 10 obesity variants (MC4R, FTO, ADRB3, PCSK1, UCP1, UCP3) across gnomAD ancestry groups, with a focus on the Middle East
 
 ## About the data
 
